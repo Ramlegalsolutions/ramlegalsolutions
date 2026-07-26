@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npx --version)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Read(//Users/apple/Desktop/RAM LEGAL SOLUTIONS /node_modules/next/dist/bin/**)",
+      "Read(//Users/apple/Desktop/RAM LEGAL SOLUTIONS /**)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /tmp/supacheck.json -w '%{http_code}\\\\n' 'https://zvofpsiemgzllpjkanec.supabase.co/rest/v1/clients?select=id&limit=1' -H 'apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp2b2Zwc2llbWd6bGxwamthbmVjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUwNjA2OTAsImV4cCI6MjEwMDYzNjY5MH0.zjFE5e-44Y6NQmyUC-oBzR2W_v33CqpgBpY13cE-1hc' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp2b2Zwc2llbWd6bGxwamthbmVjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUwNjA2OTAsImV4cCI6MjEwMDYzNjY5MH0.zjFE5e-44Y6NQmyUC-oBzR2W_v33CqpgBpY13cE-1hc')",
+      "Read(//tmp/**)",
+      "Bash(curl -s http://localhost:3000/login)",
+      "Bash(curl -s -o /dev/null -D - -X POST http://localhost:3000/login -H \"Content-Type: application/x-www-form-urlencoded\" --data \"email=nonexistent@example.com&password=wrongpassword123\")",
+      "Bash(pkill -f \"next dev\")",
+      "Read(//Users/apple/Desktop/RAM LEGAL SOLUTIONS /.claude/**)",
+      "Bash(echo \"---exit: $?---\")",
+      "Bash(rm -rf .next)",
+      "Read(//Users/apple/Desktop/RAM LEGAL SOLUTIONS /node_modules/**)",
+      "Bash(lsof -i :3000 -sTCP:LISTEN)",
+      "Bash(lsof -i :3001 -sTCP:LISTEN)",
+      "Bash(kill 27543 27544 27762 27763)",
+      "Bash(curl -s -o /dev/null -D - \"http://localhost:3000/matters/new?client_id=3\")",
+      "Bash(curl -s -o /dev/null -D - \"http://localhost:3000/matters/new\")",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
